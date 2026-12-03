@@ -10,6 +10,8 @@ import path from 'node:path';
 
 // The fixed outline of a project page. Sub-headings inside a section use ###.
 const PROJECT_SECTIONS = ['Problem', 'My role', 'What I built', 'Evidence', 'Status'];
+// Exceptions approved by Brewster: the robot page is a graded ECEG 205 ePortfolio and ends in Reflection.
+const PROJECT_SECTION_OVERRIDES = { 'line-following-robot.md': ['Problem', 'My role', 'What I built', 'Evidence', 'Reflection'] };
 // The fixed outline of a featured course page.
 const COURSE_SECTIONS = ['The course', 'What I did', 'What I learned', 'Skills and tools'];
 
@@ -47,8 +49,9 @@ for (const dir of ['src/content/projects', 'src/content/coursework']) {
       const body = text.slice(end + 5);
 
       const sections = [...body.matchAll(/^## (.+)$/gm)].map((m) => m[1].trim());
-      if (sections.join(' | ') !== PROJECT_SECTIONS.join(' | ')) {
-        errors.push(`${name}: sections are [${sections.join(', ')}], expected [${PROJECT_SECTIONS.join(', ')}]`);
+      const expected = PROJECT_SECTION_OVERRIDES[name] ?? PROJECT_SECTIONS;
+      if (sections.join(' | ') !== expected.join(' | ')) {
+        errors.push(`${name}: sections are [${sections.join(', ')}], expected [${expected.join(', ')}]`);
       }
 
       // No section may be empty.

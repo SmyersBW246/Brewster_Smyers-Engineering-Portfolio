@@ -579,11 +579,7 @@ void runMotor(int motor, int spd, int dir)
 
 </details>
 
-## Status
-
-Completed in November 2026.
-
-### Reflection
+## Reflection
 
 Before this project, voltage dividers, MOSFETs and DC motors were lecture topics I could solve on paper. On the robot they became things I had to get right for it to move. The potentiometer and the LDR are both read as voltage dividers, which is why the code can turn a knob position into a speed and a dark room into a stop. The TB6612 driver made the MOSFET and motor lectures concrete: a PWM number from the Arduino becomes an average voltage across the motor, and that sets how fast the wheel turns.
 
