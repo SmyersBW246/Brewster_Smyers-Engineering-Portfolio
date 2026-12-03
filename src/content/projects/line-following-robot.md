@@ -38,7 +38,7 @@ heroCaption: The finished robot, November 2026. Drive wheels at the back, Arduin
 
 ## Problem
 
-A line-following robot drives along dark tape on a light floor with no one steering it. Eight infrared sensors under its nose measure how much light bounces back: the floor reflects a lot, the tape very little. When the tape drifts off center, the robot turns to bring it back, many times a second. The project ran over four weekly labs in ECEG 205 (Electrical and Computer Engineering Fundamentals), each adding one layer.
+A line-following robot drives along dark tape on a light floor with no one steering it. Eight infrared sensors under its nose measure how much light bounces back: the floor reflects a lot, the tape very little. When the line moves off center, the robot turns to bring it back, many times a second. The project ran over four weekly labs in ECEG 205 (Electrical and Computer Engineering Fundamentals), each adding one layer.
 
 ## My role
 
@@ -58,11 +58,31 @@ $$c = \frac{1}{n}\sum_{\text{sensors on tape}} (2i+1) - 8$$
 
 where $n$ is the number of sensors on tape. $c$ runs from $-7$ to $+7$, and $0$ means the line is centered.
 
-### Weeks 3 & 4: Follow the line, then add sensors
+Weeks 3 and 4 share one final sketch, because Week 4 built directly on the Week 3 code. Each week had its own goal, so they are described separately below.
 
-Week 4 continued the Week 3 code, so one final sketch covers both. The loop reads the strip, turns toward the line when $c$ is off center and drives straight when it is centered, holding each command for a short drive time before reading again. If no sensor or all eight see tape, the robot stops, because it has lost the line or is looking off a table edge.
+### Week 3: Follow the line
 
-Week 4 added a potentiometer and a new sensor. The potentiometer sets speed live, $v = \text{reading} \times 250/1023$. Turning that knob, not editing code, was how we tuned speed for the speed extra credit. A light-dependent resistor (LDR) works as a lights-out switch: when its voltage passes 4.0 V the room is dark, and the robot stops.
+**Goal:** combine the Week 1 motor code and the Week 2 sensor code into one program and get the robot to complete the track on its own.
+
+The loop reads the strip, turns toward the line when $c$ is off center and drives straight when it is centered, holding each command for a short drive time before reading again. If no sensor or all eight see tape, the robot stops, because it has lost the line or is looking off a table edge.
+
+**Testing and adjusting.** The lab gave five parameters to tune: the line-detection threshold, the speed, the off-wheel turning ratio, the off-wheel direction and the drive time. We changed one at a time, ran the robot on the track, watched where it wandered off the line or lost it completely, and adjusted again until it finished reliably. The final values were:
+
+| Parameter | Final value | What it changes |
+|---|---|---|
+| Threshold | 1500 (up from 1000 in Week 2) | How dark a reading must be to count as tape |
+| Speed | set by the knob in Week 4 (100 in code) | PWM sent to the drive wheels |
+| Turning ratio | 0 | Inner wheel stops, so the robot turns in place around that wheel |
+| Off-wheel direction | forward | Direction of the inner wheel during a turn |
+| Drive time | 50 ms | How long each command runs before the next sensor read |
+
+We also tried a double turn for when the line was far off center ($|c| > 5$). It did not help, so it is left commented out in the final code.
+
+### Week 4: Add a speed knob and a light sensor
+
+**Goal:** design a small application on top of the working line follower by adding new inputs.
+
+The potentiometer sets speed live, $v = \text{reading} \times 250/1023$. Turning that knob, not editing code, was how we tuned speed for the speed extra credit. A light-dependent resistor (LDR) works as a lights-out switch: when its voltage passes 4.0 V the room is dark, and the robot stops.
 
 ## Evidence
 
@@ -559,8 +579,14 @@ void runMotor(int motor, int spd, int dir)
 
 </details>
 
-## Status
+## Reflection
 
-Completed in November 2026.
+Before this project, voltage dividers, MOSFETs and DC motors were lecture topics I could solve on paper. On the robot they became things I had to get right for it to move. The potentiometer and the LDR are both read as voltage dividers, which is why the code can turn a knob position into a speed and a dark room into a stop. The TB6612 driver made the MOSFET and motor lectures concrete: a PWM number from the Arduino becomes an average voltage across the motor, and that sets how fast the wheel turns.
 
-What I am taking from it: the class topics showed up on the robot. Voltage dividers explain how the LDR and potentiometer are read, and the MOSFET and DC motor lectures explain how the driver turns a PWM number into wheel speed.
+The sensors changed how I think about measurement. The QTR-8 does not "see" a line; it reports how long a capacitor takes to discharge, and everything after that is a choice we made. The threshold that worked on the bench in Week 2 (1000) was not the one that worked on the track, and we had to raise it to 1500 before the robot stopped losing the line. That taught me that a sensor value means nothing until you test it in the conditions where it will be used.
+
+The hardest part was tuning. With five parameters that all affect each other, changing several at once made it impossible to tell what helped. Changing one at a time and running the track after each change was slower, but it was the only way we could tell what actually worked. My first Week 3 draft code was messy, and rewriting it cleanly made the later changes much easier. Some ideas, like the double turn for sharp corrections, made sense in code but did not help on the track, so we dropped them.
+
+As a mechanical engineer, this connects most to my design work. I designed and 3D printed the sensor bracket, and its 3 to 6 mm height above the floor directly affects the sensor readings, so the mechanical and electrical sides could not be designed separately. The same test-one-change-at-a-time habit applies to my other projects, like tuning prints and machining. It also made me more interested in mechatronics, where mechanical parts, sensors and code have to work together.
+
+If I could improve the project, I would add a simple proportional controller so the robot turns harder the farther it is off the line, instead of the same fixed turn every time. That would likely be faster and smoother than tuning a fixed drive time. The most valuable part for me was seeing a full loop from sensor to code to motor work on a real device, and learning to debug it one variable at a time.
