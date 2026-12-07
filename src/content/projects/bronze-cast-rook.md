@@ -35,7 +35,7 @@ courses:
 - mech-355
 title: Bronze Cast Rook
 summary: I designed a chess rook in SolidWorks, 3D printed it as a pattern, and cast it in bronze using the lost-PLA investment process in MECH 355. Then I measured the finished piece against the CAD to see how far shrinkage and finishing moved it.
-status: Cast + measured
+status: Completed
 concept: false
 heroAlt: Finished bronze rook standing on a workbench, with a cast bronze globe in the background.
 heroCaption: The finished rook after cutting off the gating and cleaning it up with a Dremel and sandpaper. Some surface pitting from the plaster and print lines still shows.

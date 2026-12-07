@@ -36,7 +36,7 @@ figures:
 courses: []
 title: Foldable, Adjustable Laptop Stand
 summary: I designed a flat-folding stand for my 15 in Surface Laptop that sets the keyboard tilt without tools. The first print would not stay clipped together, so I redesigned it around screws and heat-set inserts. Version 2 is printed.
-status: Version 2 printed · Fit checks next
+status: Version 2 done · Working well
 concept: false
 heroAlt: Photo of the printed version 2 laptop stand from the side, with the clear tray raised on the blue prop above the blue base.
 heroCaption: Version 2, printed (side, folded from above, and front), next to the first print holding my laptop. Click any panel for full size.
@@ -68,4 +68,4 @@ The tilt angles above are design values from the CAD. I have not measured them o
 
 ## Status
 
-Version 2 is printed. Next I will measure the real tilt angles and the lid gap, then see how it holds up with daily use.
+Version 2 is done and working well in daily use. Version 3 needs to hold the laptop's full weight at the lowest tilt angles.

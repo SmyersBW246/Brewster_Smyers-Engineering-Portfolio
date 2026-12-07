@@ -29,7 +29,7 @@ facts:
 - value: 5 tools
   label: 880 lines of G-code, 1/2 in down to 1/16 in cutters
 - value: Machined
-  label: Mold complete; coasters not yet molded
+  label: Mold machined; coasters molded
 figures:
 - src: /images/coaster-section.webp
   alt: SolidWorks drawing of the coaster mold showing the mirrored Nantucket outline in a circular cavity and a section view with depths.
@@ -43,8 +43,8 @@ figures:
 courses:
 - mech-355
 title: Nantucket Coaster Injection Mold
-summary: I designed a drink coaster with an outline of Nantucket, modeled the aluminum injection mold that makes it, and programmed the CNC toolpaths in Mastercam. The mold has been machined from my G-code on the lab's Haas mill. Injection molding the coasters comes next.
-status: Mold machined · Coasters next
+summary: I designed a drink coaster with an outline of Nantucket, modeled the aluminum injection mold that makes it, and programmed the CNC toolpaths in Mastercam. The mold was machined from my G-code on the lab's Haas mill, and the coasters have been injection molded in it.
+status: Completed · Coasters molded
 concept: false
 heroAlt: Photo of the machined aluminum coaster mold from above, with the Nantucket outline raised inside the circular cavity.
 heroCaption: The machined aluminum mold (left, from above and from the side) next to the toolpath plot from my G-code and the SolidWorks mold model. In the plot, the horizontal raster is the 1/8 in bull nose clearing the base around the island, and the outer ring is the 1/4 in ball cutting the lip. Click any panel for full size.
@@ -93,4 +93,4 @@ Op 4 is where the plan saves the most time. Instead of re-running the whole pock
 
 ## Status
 
-The aluminum mold is machined and ready to use. The next step in the course is shooting plastic into it to make a set of coasters. That run will show whether the 0.004 in vents let the air out, whether the drafted lip releases cleanly, and how well the island detail survives at 0.02 in deep.
+Done. The aluminum mold was machined, and the coasters were injection molded in it.

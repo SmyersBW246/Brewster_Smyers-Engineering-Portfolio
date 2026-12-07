@@ -45,7 +45,7 @@ figures:
 courses: []
 title: Back to the Future Sunburst Wheel for My Mach-E GT
 summary: I designed a one-piece, CNC-machinable 20 inch wheel for my black 2023 Mustang Mach-E GT to give it a Back to the Future feel. It has a 72-ray sunburst face on a rim and hub that match the factory fitment. It is a CAD design, and nothing has been machined yet.
-status: Version 2 in CAD · Car measurements next
+status: Concept complete
 concept: true
 heroAlt: Rendering of a black Mustang Mach-E GT in a dark concrete tunnel fitted with the 72-ray sunburst wheels, with red brake calipers visible behind the rays.
 heroCaption: Rendering of my sunburst wheel design on a black Mach-E GT. It is a visualization of the design, not a photo of a finished wheel on the car.
@@ -90,8 +90,4 @@ All of this is CAD and calculation. The brake caliper envelope is an assumption,
 
 ## Status
 
-Version 2 is my current design, in CAD. Nothing has been machined or physically tested. Three things come next.
-
-- **Measure the car.** I need the brake caliper envelope and how far the studs stick out.
-- **Run a full solid FEA.** The beam check needs to be confirmed on the real geometry.
-- **Take weight out.** That analysis should let me thin the closed face and win back some of the 4.6 kg version 2 added.
+Complete as a concept. Version 2 is the final design, in CAD only. Nothing was machined or physically tested, and I am not taking it further. If it were built, it would first need the real brake caliper envelope from the car, a full solid FEA to confirm the beam check, and a lighter closed face to win back some of the 4.6 kg version 2 added.

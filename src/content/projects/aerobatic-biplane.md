@@ -58,7 +58,7 @@ courses:
 - mech-438
 title: Aerobatic Biplane
 summary: I developed a two-seat aerobatic biplane concept in SolidWorks and a modular MATLAB analysis of it. The model ties geometry to lift, drag, fuel use, power and trim, so I can see how one design choice affects the rest of the aircraft.
-status: MATLAB analysis complete
+status: Completed
 concept: false
 heroAlt: Actual SolidWorks views of my aircraft model in development. The model now includes landing gear and strut geometry, and is being refined alongside the analysis.
 heroCaption: My SolidWorks model (top left) next to three outputs from my MATLAB analysis, the geometry the model works from, drag against thrust at 6,000 ft and the design mission profile. Click any panel for full size.

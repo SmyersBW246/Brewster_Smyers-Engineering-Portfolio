@@ -6,7 +6,7 @@ featured: false
 hero: /images/drone-chassis-in-mold.webp
 tileLine: "The first chopped-carbon chassis, pressed in my own 3-part printed compression mold."
 role: Personal project, with the mold developed alongside MECH 355
-period: Fall 2026 · Molded, now building
+period: Fall 2026 · Building and soldering
 tools:
 - SolidWorks part + assembly modeling
 - Compression mold design
@@ -50,7 +50,7 @@ courses:
 - mech-355
 title: Compression-Molded Micro-Drone Chassis
 summary: I designed a compact quadcopter chassis and the compression mold to make it from chopped carbon fiber. The goal is to compare the molded frame with 3D-printed ones of the same shape and find out whether the composite is worth the extra manufacturing work. The first carbon chassis came out of the mold in November 2026.
-status: Chassis molded · Build in progress
+status: Chassis molded · Building and soldering
 concept: false
 heroAlt: Photo of the first chopped-carbon X-frame chassis sitting in the opened blue printed compression mold.
 heroCaption: The first chassis pressed in chopped carbon fiber, still in the printed split mold (November 2026).
