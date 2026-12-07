@@ -134,7 +134,7 @@ To hover without sinking or floating up, the full-size vehicle has to weigh abou
 
 The flow pattern in the figures is my prediction from this concept stage, not CFD or a measurement.
 
-## Test results
+### Test results
 
 The team's final hull is about 900 mm long at full size. We tested a 50 mm model in our water tunnel and a 1:3 model in the wind tunnel. Matching the Reynolds number in water would have needed 130 to 650 L/min, far more than the lab pump supplies, so the wind tunnel gave us the drag numbers and the water tunnel gave us flow visualization.
 
