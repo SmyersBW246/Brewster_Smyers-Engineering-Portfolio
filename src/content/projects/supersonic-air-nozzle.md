@@ -31,8 +31,6 @@ facts:
   label: RANS exit Mach for all three sizes
 - value: "3 sizes"
   label: S, M and L with throats of 4, 5 and 7 mm
-- value: "21 operations"
-  label: Per size, in 5 Haas setups
 figures:
 - src: /images/nozzle-mach-threeup.webp
   alt: Design-point Mach field for the S, M and L nozzles on one colour scale.
@@ -82,11 +80,19 @@ heroAlt: Design-point Mach field for the S, M and L nozzles on one colour scale.
 heroCaption: Design-point Mach field for the three nozzle sizes, from 2-D RANS in SU2.
 ---
 
-## Overview
+## Problem
+
+A schlieren demo needed a small supersonic air jet that runs off shop air. The goal was exit Mach 1.70 with a perfectly expanded jet at 57.8 psig supply, in a planar nozzle with a window so the flow can be seen.
+
+## My role
+
+I set the requirements, did the gas-dynamics design, built the parametric Fusion models, programmed the CNC toolpaths, and ran and checked the CFD and FEA for all three sizes.
+
+## What I built
 
 One design method produced three nozzle sizes with exit Mach 1.70 at 57.8 psig supply. The nozzle is planar with an acrylic window, so the jet can be shown in a schlieren demo. The small size uses an 8 degree wedge divergent contour and the medium and large use a minimum-length method of characteristics contour. Design mass flow is 28.3, 47.2 and 74.4 g/s and design thrust is 13.1, 21.9 and 34.6 N for S, M and L.
 
-## Interactive simulator
+### Interactive simulator
 
 Move the supply pressure and watch the flow regime change. The simulator is the live version of the design calculator, so it runs in the page below.
 
@@ -94,7 +100,7 @@ Move the supply pressure and watch the flow regime change. The simulator is the 
 
 [Open the simulator in its own tab](https://smyersbw246.github.io/boom-nozzle/sim/)
 
-## Design
+### Design
 
 - Design exit Mach 1.7 at 57.84 psig supply, with area ratio 1.338 and p0/pe of 4.936, for a perfect gas at 293 K supply.
 - Throats are 4, 5 and 7 mm wide and 6, 8 and 9 mm deep, giving throat areas of 24, 40 and 63 mm squared.
@@ -103,15 +109,17 @@ Move the supply pressure and watch the flow regime change. The simulator is the 
 - A boundary-layer estimate lowers exit Mach to about 1.68 to 1.69.
 - Supply air must be dry, with a dew point of -40 C or lower, or condensation fog appears in the jet.
 
-## CAD
+### CAD
 
 The block, frame and window are parametric in Fusion for each size and exported as STEP. Ten 1/4-20 bolts hold a 6061-T6 frame over the acrylic window, which sits in a clearance pocket sealed by an O-ring.
 
-## CAM for the Haas VF-1
+### CAM for the Haas VF-1
 
 Each size has five setups, which are block top, block bottom, frame underside, frame top and window. They are post-processed to Haas G-code with 21 operations per size. Size L uses a 1/4 in end mill for its largest features.
 
-## CFD
+## Evidence
+
+### CFD
 
 - 2-D Euler and Menter SST RANS in SU2 on a 54,000 cell fine mesh, with fine and coarse meshes agreeing to 0.02 percent.
 - RANS exit Mach is about 1.1 percent below theory, which the analysis attributes to boundary-layer blockage.
@@ -119,7 +127,7 @@ Each size has five setups, which are block top, block bottom, frame underside, f
 - At 5 psig the 1-D theory predicts a normal shock in the nozzle, but RANS shows a smeared compression instead of a distinct shock.
 - The Euler mass flow on M and L is likely not converged and is read as a low bound of 1.5 to 2 percent.
 
-## FEA
+### FEA
 
 - Window and block were modelled in CalculiX with 10-node tetrahedra.
 - Acrylic window safety factor at 125 psig is 15.8 (S), 11.8 (M) and 13.4 (L), checked against Roark plate formulas.
@@ -127,13 +135,13 @@ Each size has five setups, which are block top, block bottom, frame underside, f
 - At 250 psig, the 2x proof case, the window safety factors are 7.9, 5.9 and 6.7.
 - CalculiX window stress is 0.756 (S), 0.722 (M) and 0.829 (L) of the simply supported value.
 
-## Open issue
-
-Ten bolts at 60 in-lb clamp the window harder than the acrylic long-term guide of 10.3 MPa allows, so bolt preload, not gas pressure, sets the stress. Candidate fixes are a lower torque of about 15 in-lb or a window cut slightly below the pocket depth. The fix is not chosen, so the nozzle has not been built.
-
-## Report and links
+### Report and links
 
 - [Four-page report (PDF)](https://smyersbw246.github.io/boom-nozzle/Nozzle_Report.pdf)
 - [Interactive simulator](https://smyersbw246.github.io/boom-nozzle/sim/)
 - [Live project page](https://smyersbw246.github.io/boom-nozzle/)
 - [Source repository](https://github.com/SmyersBW246/boom-nozzle)
+
+## Status
+
+Design, CAD, CAM, CFD and FEA are complete for all three sizes. Ten bolts at 60 in-lb clamp the window harder than the acrylic long-term guide of 10.3 MPa allows, so bolt preload, not gas pressure, sets the stress. Candidate fixes are a lower torque of about 15 in-lb or a window cut slightly below the pocket depth. The fix is not chosen, so the nozzle has not been built.
