@@ -74,6 +74,12 @@ figures:
 - src: /images/nozzle-jet-particles-L.gif
   alt: Animated particles moving through the large nozzle jet.
   caption: Animated particle view of the size L jet.
+- src: /images/nozzle-pitot-setup-iso.webp
+  alt: Fusion model of the medium nozzle on a base plate with pressure gauges and tubing.
+  caption: Hypothetical test setup only. Pressure taps along the channel feed a row of gauges. Not designed, built or tested.
+- src: /images/nozzle-pitot-exit-closeup.webp
+  alt: Close view of a pitot probe at the exit of the medium nozzle.
+  caption: Hypothetical pitot probe at the nozzle exit. Not designed, built or tested.
 courses: []
 title: Mach 1.7 Supersonic Air Nozzle
 summary: A flat air nozzle that narrows and then widens to push shop air past the speed of sound, with a clear acrylic side window so a light-and-mirror camera setup can show the shock waves. Three sizes were designed, modelled in CAD, programmed for CNC and checked with flow and stress simulations.
@@ -158,10 +164,8 @@ Design, CAD, CAM, CFD and FEA are complete for all three sizes. Ten bolts at 60 
 
 ### Possible test setup (hypothetical)
 
-This is only an idea for how the medium nozzle could be instrumented. It is not designed, built or validated, and nothing here has been tested. The pictures come from a Fusion model I made to think the idea through.
+This is only an idea for how the medium nozzle could be instrumented. It is not designed, built or validated, and nothing here has been tested. The last two pictures in the gallery come from a Fusion model I made to think the idea through.
 
 The idea is to drill small pressure taps along the channel so that tubes carry the local pressure out to a row of gauges. A thin pitot probe, which is a small tube that points into the flow and reads the pressure of air brought to a stop, would sit at the exit. Together they could be compared with the simulated pressures and the exit Mach number. The tap positions, probe size, tubing and gauge choice are all placeholders until I decide what is worth measuring.
 
-![Fusion model of the medium nozzle on a base plate with a row of pressure gauges and tubing, shown as a hypothetical test setup](/images/nozzle-pitot-setup-iso.webp)
 
-![Close view of a pitot probe sitting at the exit of the medium nozzle, shown as a hypothetical test setup](/images/nozzle-pitot-exit-closeup.webp)
