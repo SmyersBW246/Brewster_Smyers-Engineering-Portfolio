@@ -146,9 +146,8 @@ Each size has five setups, which are block top, block bottom, frame underside, f
 - At 250 psig, twice the working pressure, the window safety factors are 7.9, 5.9 and 6.7.
 - CalculiX window stress is 0.756 (S), 0.722 (M) and 0.829 (L) of the value for a plate resting loosely on its edges.
 
-### Report and links
+### Links
 
-- [Four-page report (PDF)](https://smyersbw246.github.io/boom-nozzle/Nozzle_Report.pdf)
 - [Interactive simulator](https://smyersbw246.github.io/boom-nozzle/sim/)
 - [Live project page](https://smyersbw246.github.io/boom-nozzle/)
 - [Source repository](https://github.com/SmyersBW246/boom-nozzle)
