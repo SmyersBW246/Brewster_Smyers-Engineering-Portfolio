@@ -1,9 +1,9 @@
 {
-  "pages": 24,
-  "internalReferences": 2216,
-  "imageReferences": 133,
+  "pages": 25,
+  "internalReferences": 2340,
+  "imageReferences": 155,
   "renderedMathExpressions": 20,
-  "embeddedStylePages": 24,
+  "embeddedStylePages": 25,
   "deploymentBase": "/",
   "errors": []
 }

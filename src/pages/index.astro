@@ -1,6 +1,6 @@
 ---
 // Home page, A+ design preview.
-// Order: hero (statement + featured project), quick facts, tools band, six selected projects,
+// Order: hero (statement + featured project), quick facts, tools band, seven selected projects,
 // every other project ("More projects"), the three themes with proofs, closing call to action.
 // To change the tiles, edit "picks". Every project not in "picks" appears under "More projects".
 import Base from '../layouts/Base.astro';
@@ -41,7 +41,7 @@ const themes = [
   },
 ];
 
-// The six tiles in the main grid, in order. These are file names in src/content/projects.
+// The seven tiles in the main grid, in order. These are file names in src/content/projects.
 const picks = [
   'micro-drone-chassis',
   'ack-coaster-mold',
@@ -49,6 +49,7 @@ const picks = [
   'autonomous-underwater-vehicle',
   'aerobatic-biplane',
   'outdoor-landmark-chair',
+  'supersonic-air-nozzle',
 ];
 const all = (await getCollection('projects', (p) => !p.data.hidden)).sort((a, b) => a.data.order - b.data.order);
 const byId = new Map(all.map((p) => [p.id, p]));
