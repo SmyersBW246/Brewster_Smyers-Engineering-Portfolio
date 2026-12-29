@@ -49,4 +49,4 @@ export const chapters = [
     ]
   }
 ];
-export const ending = "For Summer 2027, I\u2019m looking for hands-on engineering work in design, manufacturing, construction or engineering consulting: jobs where something physical gets built and someone has to line up the people, schedule and budget behind it. I want to keep learning, contribute to a team, and get closer to the things we\u2019re building.";
+export const ending = "I\u2019m drawn to hands-on engineering work in design, manufacturing, construction and engineering consulting, where something physical gets built and someone has to line up the people, schedule and budget behind it. I want to keep learning, contribute to a team, and get closer to the things we\u2019re building.";

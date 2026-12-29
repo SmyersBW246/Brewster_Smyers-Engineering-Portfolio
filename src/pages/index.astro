@@ -64,7 +64,7 @@ const lead = byId.get('micro-drone-chassis');
       <p class="eyebrow">Mechanical Engineering · Bucknell 2028</p>
       <h1>I build.<br/>I ask <em>why.</em><br/>I lead.</h1>
       <p class="ap-statement">I like taking an idea from a sketch, leading the team that builds it, and ending with something people actually use.</p>
-      <p class="ap-avail">Seeking a Summer 2027 mechanical engineering internship.</p>
+      <p class="ap-avail">Bucknell junior interested in mechanical design, manufacturing and construction.</p>
       <div class="ap-buttons">
         <a class="button" href="#selected-work">See my projects <span aria-hidden="true">↓</span></a>
         <a class="button ghost" href={url('resume/')}>Résumé <span aria-hidden="true">↗</span></a>
@@ -72,7 +72,7 @@ const lead = byId.get('micro-drone-chassis');
     </div>
     {lead && (
       <a class="ap-sheet" href={url(`projects/${lead.id}/`)} aria-label={`Featured project: ${lead.data.shortTitle}`}>
-        <span class="ap-sticker">Summer 2027</span>
+        <span class="ap-sticker">Fall 2026</span>
         <div class="ap-sheet-img">
           <img src={url(lead.data.hero)} alt={lead.data.heroAlt} width="1400" height="1867" fetchpriority="high"/>
         </div>
@@ -89,7 +89,7 @@ const lead = byId.get('micro-drone-chassis');
   <section class="ap-facts" aria-label="At a glance">
     <div class="wrap">
       <div><small>Degree</small><p>B.S. Mechanical Engineering, with minors in Mathematics and Business Analytics. Bucknell University, May 2028</p></div>
-      <div><small>Looking for</small><p>A Summer 2027 internship in mechanical design or manufacturing</p></div>
+      <div><small>Interests</small><p>Mechanical design, manufacturing, construction and engineering consulting</p></div>
       <div><small>Tools</small><p>SolidWorks (CSWA), Mastercam, MATLAB, Excel, Python and Arduino</p></div>
     </div>
   </section>
@@ -149,10 +149,10 @@ const lead = byId.get('micro-drone-chassis');
 
   {/* Closing call to action */}
   <section class="closing wrap">
-    <p class="eyebrow">Summer 2027</p>
+    <p class="eyebrow">Get in touch</p>
     <h2>Ready to build<br/>what comes next.</h2>
     <div>
-      <p>I’m pursuing Summer 2027 engineering internships in mechanical design, manufacturing, construction and engineering consulting.</p>
+      <p>I like talking with people who design, make and build things. If you work in mechanical design, manufacturing, construction or engineering consulting, I’d be glad to hear from you.</p>
       <div class="ap-buttons">
         <a class="button" href={url('contact/')}>Get in touch <span aria-hidden="true">↗</span></a>
         <a class="button ghost" href={url('about/')}>About me <span aria-hidden="true">↗</span></a>
