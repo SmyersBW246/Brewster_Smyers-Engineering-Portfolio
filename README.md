@@ -1,51 +1,35 @@
-# Brewster Smyers · Engineering portfolio
+# Brewster Smyers, engineering portfolio
 
-An Astro static website, recovered and extended from the earlier portfolio work. The source is connected to GitHub at https://github.com/SmyersBW246/Brewster_Smyers-Engineering-Portfolio and is published to GitHub Pages only when the manual workflow is run (see `docs/DEPLOYMENT.md`).
+I'm a mechanical engineering student at Bucknell (class of 2028). This is the source for my portfolio site, which has my projects in machining, molding, fluids and simulation, along with the coursework behind them.
 
-## Refinement checkpoint v2
+**[Open the live site](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/)**
 
-Homepage and About are refined, six personal photographs integrated, bicycle mount removed. See docs/REFINEMENT_QA.md for changes and validation, NEXT_ACTION.md for continuation.
+[![Aluminum coaster mold, machined on a Haas mill from my G-code](public/images/coaster-mold-photo-top.webp)](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/projects/ack-coaster-mold/)
 
-## Open the finished draft
+## Projects to start with
 
-Install Node.js 24 or later from https://nodejs.org/ if needed. The ZIP includes a finished `dist/` build, so no dependency installation is needed to review it.
+| Project | What I did |
+|---|---|
+| [Coaster injection mold](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/projects/ack-coaster-mold/) | Designed the mold, programmed it in Mastercam and had it machined in aluminum on a Haas mill from my G-code |
+| [Micro-drone chassis](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/projects/micro-drone-chassis/) | Pressed a chopped-carbon frame in a 3-part compression mold I designed and printed |
+| [CAM Tutor](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/projects/cam-tutor-fusion-addin/) | Built a Fusion add-in with Claude Code that plans CNC toolpaths and cites a rule for each choice |
+| [Mach 1.7 nozzle](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/projects/supersonic-air-nozzle/) | Took a supersonic nozzle from hand calculations to CAD, CFD, FEA and G-code |
+| [Underwater vehicle and water tunnel](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/projects/autonomous-underwater-vehicle/) | Designed the water tunnel as one of three main contributors on a six-person team |
 
-On Windows, double-click `START_PREVIEW.cmd`. Otherwise run `node scripts/serve-build.mjs` from this folder. Open http://127.0.0.1:4321. Keep the terminal open while reviewing. The server listens only on your own computer. Opening `dist/index.html` directly as a file does not resolve website links correctly.
+## How the site is built
 
-## Edit and rebuild
+The site is static and made with [Astro](https://astro.build/). Each project is one Markdown file in `src/content/projects/`, and the pages are generated from those files. I used AI coding assistants to build and maintain it, and I decide what goes on it and check each page against the evidence I have.
+
+A push never changes the live site. Publishing is a separate GitHub Actions workflow that I start by hand, and it checks the content, builds the site and verifies the build before it deploys.
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Open the local address printed by Astro. After edits:
-
-```bash
-npm run check:content
-npm run build
-npm run verify
-```
-
-Project copy lives in `src/content/projects/`; subject notes live in `src/content/coursework/`. Content collections create pages automatically. Real media and approved downloads belong in `public/`. Research, progress records and handoff notes stay outside the public build.
-
-## Included
-
-- 22 pages: Home, project index, ten case studies, tiered coursework index with three featured course pages, AI + Learning, Brewster's Desk, About, Resume, Contact and a 404 page.
-- Homepage built on three themes (build, ask why, lead) with six project tiles: chair, coaster mold, bronze rook, pipe bracket, underwater vehicle + water tunnel and biplane.
-- 110 governing-equation cards plus equations in the teaching prose, rendered with KaTeX and accessible MathML.
-- Three concise project PDF briefs, the supplied MATLAB archive and supplied resume PDF.
-- Recovery records, source references, content/asset inventories, QA records and maintenance/deployment guides.
-- Git history in `checkpoints/portfolio-history.bundle` in the packaged ZIP.
-
-## Read before publishing
-
-See `docs/DEPLOYMENT.md` and `docs/REVIEW_QUESTIONS.md`. Course notes are not a completed-course transcript. Many personal course statuses still require confirmation. The supplied resume is dated September 27 and contains a phone number and email address. The site currently includes `noindex,nofollow`; this is an indexing preference, not access control.
-
-Publication requires explicit approval. The workflow is manual-only, requires its approval checkbox, and never runs on a source push. Do not make a repository public to get free hosting without approval. GitHub Pages availability for private repositories depends on the account plan.
-
-## Resume in a new Work session
-
-Upload this ZIP and say: “Continue from NEXT_ACTION.md. Preserve finished work, validate the current build, and finish the next unresolved milestone. Do not publish or push without my approval.”
-
-Use `WORK_RECOVERY_PROMPT.md` for a fuller restart. Recovered git history can optionally be restored with `git clone checkpoints/portfolio-history.bundle portfolio-restored`. The provided working tree includes the ready-made `dist/` preview; it is intentionally not tracked in Git.
+| Folder | Contents |
+|---|---|
+| `src/` | Pages, components, project and course content |
+| `public/` | Photos, drawings and downloads |
+| `scripts/` | Content and build checks |
+| `docs/` | Deployment guide, and the build log in `docs/build-log/` |

@@ -24,6 +24,6 @@ Replace `public/resume/Brewster_Smyers_Resume.pdf` with the approved new PDF and
 
 ## Verify and preserve
 
-Run `npm run check:content`, `npm run build`, `npm run verify`. Review at desktop and phone widths. Commit the finished change, update PROGRESS.md and NEXT_ACTION.md, and preserve the updated source ZIP or private GitHub remote. The optional PDF brief generator requires Python, Pillow and ReportLab, but building the website does not.
+Run `npm run check:content`, `npm run build`, `npm run verify`. Review at desktop and phone widths. Commit the finished change, update docs/build-log/PROGRESS.md and docs/build-log/NEXT_ACTION.md, and preserve the updated source ZIP or private GitHub remote. The optional PDF brief generator requires Python, Pillow and ReportLab, but building the website does not.
 
 `npm run verify` checks all generated HTML routes, local links and anchors, image alt text, CSS font assets, one H1 per page, metadata and math error markers. It does not validate engineering claims or live external sites.

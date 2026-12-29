@@ -18,7 +18,7 @@ The repository already exists, under the name above rather than the one suggeste
 6. After approval, check your account supports Pages from private repositories. If it does not, discuss a hosting option or approve a public-source change separately. Do not change visibility silently.
 7. In Settings → Pages, choose GitHub Actions as the source. The workflow remains inactive on pushes.
 8. In Actions → Publish approved portfolio → Run workflow, check the publication approval box and run it. This publishes the `dist/` artifact. Subsequent updates also require a manual run.
-9. Open the returned Pages URL and check the homepage, two nested pages, PDF and MATLAB downloads on phone and desktop. Record the real repository and live URL in PROJECT_MASTER.md and PROGRESS.md.
+9. Open the returned Pages URL and check the homepage, two nested pages, PDF and MATLAB downloads on phone and desktop. Record the real repository and live URL in docs/build-log/PROJECT_MASTER.md and docs/build-log/PROGRESS.md.
 
 ## Base paths
 

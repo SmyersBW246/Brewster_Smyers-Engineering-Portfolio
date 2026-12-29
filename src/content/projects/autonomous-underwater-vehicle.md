@@ -8,7 +8,7 @@ heroGallery:
 - src: /images/auv-flow-viz.webp
   alt: Laser-lit water tunnel photo of the model hull, with traced streamlines showing laminar attachment over the hull and transitional flow in the wake.
 - src: /images/auv-cd-vs-re.webp
-  alt: Plot of measured drag coefficient against Reynolds number from the wind tunnel, flattening between about 0.67 and 0.73.
+  alt: Plot of measured drag coefficient against Reynolds number from the wind tunnel, mostly between 0.67 and 0.73, with three points near 0.60 to 0.63 at low speed.
 - src: /images/auv-windtunnel-setup.webp
   alt: The orange printed model mounted on a sting inside the clear wind tunnel test section.
 - src: /images/auv-tunnel-assembled-2.webp
@@ -16,8 +16,8 @@ heroGallery:
 tileImage:
   src: /images/auv-flow-channel-front.webp
   alt: Isometric SolidWorks view of the water tunnel flow channel, a narrow inlet widening into a wider test section.
-tileLine: "Team lead on a team of six: hull tested at a drag coefficient of 0.674 to 0.727 in the wind tunnel."
-role: Team lead, water tunnel design and individual hull concept
+tileLine: "One of three main contributors on a six-person team: hull measured at a drag coefficient of 0.60 to 0.73 in the wind tunnel."
+role: One of three main contributors, water tunnel design and individual hull concept
 period: Fall 2026 · Completed
 tools:
 - SolidWorks
@@ -32,14 +32,17 @@ facts:
   label: Buoyant force on the full-size hull, by hand
 figures:
 - src: /images/auv-cd-vs-re.webp
-  alt: Scatter plot of drag coefficient against Reynolds number from 0 to about 56,000. One startup point sits near 1.0; the rest dip to about 0.62 near Re 10,000 and then level off between about 0.67 and 0.73.
-  caption: Measured drag coefficient against Reynolds number from our wind tunnel sweep. The point near 1.0 on the far left is the tunnel starting up and was set aside. The minimum is 0.674 at Re 20,648 (7.96 m/s).
+  alt: Scatter plot of drag coefficient against Reynolds number from about 8,400 to 58,400. Three points dip to 0.60 to 0.63 near Re 10,000; the rest rise slowly from about 0.67 to 0.73.
+  caption: Measured drag coefficient against Reynolds number from our wind tunnel sweep. The shaded band is the 0.65 to 0.70 target. The best point inside it is 0.674 at Re 20,648 (7.96 m/s), and above Re 35,000 the curve levels off at 0.71 to 0.72. A startup point at Re 1,119 was left out as balance noise. Plotted from our raw test data.
 - src: /images/auv-flow-viz.webp
   alt: Laser-lit side view of the model in the water tunnel with yellow traced streamlines, labelled laminar attachment over the top of the hull and transitional flow behind it.
-  caption: Laser flow visualization in our water tunnel. Traces stay attached over the hull, then turn transitional in the wake. The camera could not focus well enough to measure the wake width.
+  caption: Laser flow visualization in our water tunnel. Traces, drawn with a program written with Codex, stay attached over the hull, then become transitional in the wake. The camera could not focus well enough to measure the wake width.
 - src: /images/auv-windtunnel-setup.webp
   alt: The orange printed model mounted on a sting inside the clear wind tunnel test section.
   caption: The model on its sting in the Dana wind tunnel, connected to the force balance.
+- src: /images/auv-windtunnel-model.webp
+  alt: Close-up of the orange 3D-printed hull model with its tail fins, inside the clear wind tunnel test section.
+  caption: Close-up of the printed model in the test section. The side that faced the flow was the side printed against supports, so it was rough. Next time we would face the smooth side into the flow.
 - src: /images/auv-matlab-geometry.webp
   alt: Four MATLAB panels of the proposed underwater-vehicle hull. Side view with nose, body and tail sections, circular front view, predicted flow pattern, and a summary giving length 1.10 m, diameter 0.20 m, L/D 5.5, frontal area 0.0314 square meters and wetted area 0.616 square meters.
   caption: MATLAB geometry sheet for my hull. The side view, front view and predicted streamlines all come from one set of hull dimensions. The flow pattern is a prediction, not CFD or a measurement.
@@ -71,8 +74,8 @@ document: /documents/AUV_Project_Brief.pdf
 courses:
 - mech-313
 title: Underwater Vehicle and Miniature Water Tunnel
-summary: For Fluid Dynamics, my team designed the hull of an unmanned underwater vehicle (UUV) and a small water tunnel to test it in. I led the team and owned the water tunnel. We tested scale models in the wind tunnel for drag and in our water tunnel for flow visualization, and the hull met the drag target of 0.65 to 0.70.
-status: Completed · Drag target met
+summary: For Fluid Dynamics, my team designed the hull of an unmanned underwater vehicle (UUV) and a small water tunnel to test it in. I was one of its three main contributors and designed the water tunnel. We tested scale models in the wind tunnel for drag and in our water tunnel for flow visualization, and the hull's drag coefficient was inside the 0.65 to 0.70 target band through the middle speeds.
+status: Completed · Wind tunnel tested
 concept: false
 heroAlt: Laser-lit water tunnel photo of the model hull, with traced streamlines showing laminar attachment over the hull and transitional flow in the wake.
 heroCaption: Laser flow visualization in our water tunnel and the measured drag curve from the wind tunnel (top), then the model in the wind tunnel and the water tunnel we built in clear acrylic. Click any panel for full size.
@@ -86,7 +89,7 @@ A 1.1 m vehicle is too big to test in a lab, so the project works at small scale
 
 ## My role
 
-I was the team lead on a team of six. I organized the team, split up the work so everyone owned a piece, and kept the testing on schedule. I owned the water tunnel from design through the leak test and flow visualization, helped run the wind tunnel sweep, and worked the similarity math that set the test speeds. A teammate owned the final hull design.
+I was one of the three main contributors on a six-person team. I designed the water tunnel in CAD, did the hydrostatic, buoyancy and similarity calculations that set the test speeds, helped run the wind and water tunnel tests, and helped build the final presentation. A teammate owned the final hull design.
 
 Before the team phase, I did my own research, hull concept and hand calculations. Those are the 1.10 m hull and the hydrostatics numbers in the concept sections below.
 
@@ -114,13 +117,13 @@ The tunnel is a small open-channel flume I designed in SolidWorks. It has to fit
 - **Test section.** Leak-free and clear, with the model sitting in steady, even flow.
 - **Plumbing.** Easy to fill and drain, with 1/2 in fittings that connect to a variable-speed pump rated up to 90 L/min.
 
-The design uses 5 mm (0.2 in) acrylic sheet bonded with solvent. The whole tunnel sits inside a lab bench tank, which catches any spills and holds the pump. Dye or small seeding particles in the water will make the flow visible, so we can see where it stays attached to the hull and where the wake starts.
+The design called for 5 mm (0.2 in) acrylic sheet, and the built tunnel is joined with epoxy and hot glue. The whole tunnel sits inside a lab bench tank, which catches any spills and holds the pump. A laser lights up the flow so it can be filmed, to see where it stays attached to the hull and where the wake starts.
 
 The test section also sets how narrow the channel is. The class defines a narrow space as one where the vehicle blocks more than 10% of the channel's cross-section, so the tunnel width and water depth have to be sized around the model.
 
 ## Evidence
 
-So far the evidence is hand calculation and CAD. I split the hull into a rounded half-ellipsoid nose, a cylinder and a cone, then worked out the hydrostatics for fresh water at a 5 m operating depth.
+At the concept stage, I split the hull into a rounded half-ellipsoid nose, a cylinder and a cone, then worked out the hydrostatics for fresh water at a 5 m operating depth.
 
 | Quantity | Result |
 |---|---|
@@ -143,11 +146,19 @@ The team's final hull is about 900 mm long at full size. We tested a 50 mm model
 | Full-size Reynolds number, cruise to top speed | about 12,000 to 60,000 |
 | Wind tunnel sweep | 3.25 to 22.5 m/s, Re about 8,400 to 58,400 |
 | Peak drag force on the model | 2.6 N |
-| Minimum drag coefficient | 0.674 at Re about 20,650 |
+| Best drag coefficient inside the target | 0.674 at Re about 20,650 |
 | Drag coefficient above Re 35,000 | 0.71 to 0.727, flat |
 | Water tunnel | 400 mm long, 1.737 L, passed the leak test |
 
-The drag coefficient stayed inside the 0.65 to 0.70 target across the low and middle speeds and leveled off instead of jumping, which says the rounded nose and tapered tail kept the flow from separating suddenly. In the water tunnel, laser-lit flow stayed attached along the hull before turning turbulent in the wake. Scaled up to the full hull in seawater, that is about 0.4 N of drag at 0.1 m/s cruise and about 10 N at 0.5 m/s top speed.
+The drag coefficient was inside the 0.65 to 0.70 target from about Re 16,000 to 30,000, slightly above it (up to 0.727) at higher speeds, and mostly below it near cruise (0.60 to 0.63). It rose gradually with no sudden jump, which suggests the flow did not change abruptly over this range. In the water tunnel, laser-lit flow stayed attached along the hull before becoming transitional in the wake. Scaled up to the full hull in seawater, that is about 0.4 N of drag at 0.1 m/s cruise and about 10 N at 0.5 m/s top speed.
+
+### Reading the graph
+
+- **Startup point (left off).** At Re 1,119 the force was only 0.0013 N, which is within balance noise, so its drag coefficient of 0.99 is not meaningful.
+- **Three low points.** At Re 9,652, 10,819 and 11,432 the drag coefficient is 0.60 to 0.63. The forces are only 0.06 to 0.09 N, where a few thousandths of a newton of noise or zero drift moves the result noticeably. Two of the three are repeat runs taken after the top-speed run. We cannot tell from this data whether the dip is real.
+- **Reference area.** These coefficients use length times diameter (0.012 m²). Using the frontal area (0.00126 m²) would make every value about 9.5 times larger, roughly 6.4, so compare them only with numbers on the same basis.
+- **Side force.** A symmetric hull pointed straight into the flow should read close to zero normal force. Ours reached about 22% of the drag force, which points to the model sitting at a slight angle, possibly with some effect from the fins.
+- **Other error sources.** The model moved slightly in its mount (we taped it), the side facing the flow was rough from print supports, and no mount drag was subtracted because we judged it negligible.
 
 The raw wind tunnel log and our drag coefficient table are in the [test data workbook](../../documents/AUV_WindTunnel_Data.xlsx).
 

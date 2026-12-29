@@ -14,7 +14,7 @@ catalog: https://coursecatalog.bucknell.edu/archive/2025-2026/collegeofengineeri
 catalogYear: 2025-2026
 order: 3
 documented: true
-connection: Leading a team designing an underwater vehicle hull and the water tunnel to test it.
+connection: One of three main contributors on a six-person team that designed an underwater vehicle hull and the water tunnel to test it.
 relatedProjects:
 - autonomous-underwater-vehicle
 topics:
@@ -105,7 +105,7 @@ Bucknell's fluid dynamics course: control-volume conservation laws, dimensional 
 
 ## What I did
 
-- **Team lead.** I lead a team designing the hull of an unmanned underwater vehicle and a small water tunnel to test it in. I own the tunnel design.
+- **Team project.** I was one of the three main contributors on a six-person team designing the hull of an unmanned underwater vehicle and a small water tunnel to test it in. I designed the tunnel.
 - **Hull concept.** Compared torpedo hulls, multi-thruster vehicles and gliders, then proposed a 1.10 m by 0.20 m torpedo hull: a rounded nose, a cylindrical middle for equipment and a long tapered tail to delay flow separation.
 - **Hand calculations.** About 267 N of buoyancy and 49 kPa of gauge pressure at 5 m depth, with the center of gravity below the center of buoyancy so the hull rights itself.
 - **Water tunnel.** An acrylic open-channel flume in SolidWorks, no longer than 400 mm and holding under 2 L of water, fed by a variable-speed pump. We will test a model no longer than 100 mm and scale the results up.
@@ -118,4 +118,4 @@ A small model only predicts the full-size hull if the scaling holds, so the tunn
 
 ## Skills and tools
 
-SolidWorks · Hydrostatics and buoyancy · Similarity scaling · Test rig design · Team leadership
+SolidWorks · Hydrostatics and buoyancy · Similarity scaling · Test rig design
